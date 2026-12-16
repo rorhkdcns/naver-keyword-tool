@@ -1,58 +1,58 @@
 {
-  "updatedAt": "2026-12-15T15:11:50.592Z",
-  "dateStamp": "20261215",
+  "updatedAt": "2026-12-16T09:23:37.034Z",
+  "dateStamp": "20261216",
   "total": 145,
   "recommended": 21,
   "keywords": [
     {
       "keyword": "건강관리협회",
-      "pc": 6010,
-      "mobile": 17700,
-      "total": 23710,
+      "pc": 6210,
+      "mobile": 18200,
+      "total": 24410,
       "compIdx": "중간",
-      "score": 9484,
+      "score": 9764,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "웰니스",
-      "pc": 6050,
-      "mobile": 24900,
-      "total": 30950,
+      "pc": 6220,
+      "mobile": 25100,
+      "total": 31320,
       "compIdx": "높음",
-      "score": 6190,
+      "score": 6264,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "보습크림",
-      "pc": 2310,
+      "pc": 2190,
       "mobile": 12600,
-      "total": 14910,
+      "total": 14790,
       "compIdx": "중간",
-      "score": 5964,
+      "score": 5916,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "춘천건강관리협회",
-      "pc": 790,
-      "mobile": 3190,
-      "total": 3980,
+      "pc": 810,
+      "mobile": 3250,
+      "total": 4060,
       "compIdx": "낮음",
-      "score": 3980,
+      "score": 4060,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "수면영양제",
-      "pc": 3440,
-      "mobile": 3670,
-      "total": 7110,
+      "pc": 3170,
+      "mobile": 3640,
+      "total": 6810,
       "compIdx": "중간",
-      "score": 2844,
+      "score": 2724,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "수면",
-      "pc": 810,
-      "mobile": 3210,
+      "pc": 830,
+      "mobile": 3190,
       "total": 4020,
       "compIdx": "중간",
       "score": 1608,
@@ -60,47 +60,47 @@
     },
     {
       "keyword": "스킨케어",
-      "pc": 4740,
-      "mobile": 2730,
-      "total": 7470,
+      "pc": 4790,
+      "mobile": 2720,
+      "total": 7510,
       "compIdx": "높음",
-      "score": 1494,
+      "score": 1502,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "힐링",
-      "pc": 920,
-      "mobile": 5360,
-      "total": 6280,
+      "pc": 940,
+      "mobile": 5270,
+      "total": 6210,
       "compIdx": "높음",
-      "score": 1256,
+      "score": 1242,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "웰니스심플",
       "pc": 5,
-      "mobile": 2820,
-      "total": 2825,
+      "mobile": 2830,
+      "total": 2835,
       "compIdx": "중간",
-      "score": 1130,
-      "diagnoseTag": "포스팅추천"
-    },
-    {
-      "keyword": "스킨케어세트",
-      "pc": 2230,
-      "mobile": 250,
-      "total": 2480,
-      "compIdx": "중간",
-      "score": 992,
+      "score": 1134,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "스트레스해소법",
-      "pc": 810,
-      "mobile": 3950,
-      "total": 4760,
+      "pc": 850,
+      "mobile": 3940,
+      "total": 4790,
       "compIdx": "높음",
-      "score": 952,
+      "score": 958,
+      "diagnoseTag": "포스팅추천"
+    },
+    {
+      "keyword": "스킨케어세트",
+      "pc": 1880,
+      "mobile": 260,
+      "total": 2140,
+      "compIdx": "중간",
+      "score": 856,
       "diagnoseTag": "포스팅추천"
     },
     {
@@ -115,55 +115,64 @@
     {
       "keyword": "피부보습제",
       "pc": 470,
-      "mobile": 3240,
-      "total": 3710,
+      "mobile": 3220,
+      "total": 3690,
       "compIdx": "높음",
-      "score": 742,
+      "score": 738,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "웰니스호텔",
-      "pc": 490,
-      "mobile": 2900,
-      "total": 3390,
+      "pc": 500,
+      "mobile": 2940,
+      "total": 3440,
       "compIdx": "높음",
-      "score": 678,
+      "score": 688,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "릴렉스",
-      "pc": 490,
-      "mobile": 2690,
-      "total": 3180,
+      "pc": 500,
+      "mobile": 2710,
+      "total": 3210,
       "compIdx": "높음",
-      "score": 636,
+      "score": 642,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "웰빙",
-      "pc": 540,
-      "mobile": 1920,
-      "total": 2460,
+      "pc": 550,
+      "mobile": 1900,
+      "total": 2450,
       "compIdx": "높음",
-      "score": 492,
+      "score": 490,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "한국건강관리협회강원",
-      "pc": 160,
+      "pc": 170,
       "mobile": 280,
-      "total": 440,
+      "total": 450,
       "compIdx": "낮음",
-      "score": 440,
+      "score": 450,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "바디케어",
-      "pc": 230,
-      "mobile": 1550,
-      "total": 1780,
+      "pc": 240,
+      "mobile": 1520,
+      "total": 1760,
       "compIdx": "높음",
-      "score": 356,
+      "score": 352,
+      "diagnoseTag": "포스팅추천"
+    },
+    {
+      "keyword": "보습제",
+      "pc": 380,
+      "mobile": 1280,
+      "total": 1660,
+      "compIdx": "높음",
+      "score": 332,
       "diagnoseTag": "포스팅추천"
     },
     {
@@ -176,36 +185,27 @@
       "diagnoseTag": "포스팅추천"
     },
     {
-      "keyword": "보습제",
-      "pc": 370,
-      "mobile": 1280,
-      "total": 1650,
-      "compIdx": "높음",
-      "score": 330,
-      "diagnoseTag": "포스팅추천"
-    },
-    {
       "keyword": "수면보조제",
-      "pc": 270,
-      "mobile": 1240,
-      "total": 1510,
+      "pc": 280,
+      "mobile": 1280,
+      "total": 1560,
       "compIdx": "높음",
-      "score": 302,
+      "score": 312,
       "diagnoseTag": "포스팅추천"
     },
     {
       "keyword": "수면젤리",
       "pc": 90,
-      "mobile": 520,
-      "total": 610,
+      "mobile": 530,
+      "total": 620,
       "compIdx": "중간",
-      "score": 244,
+      "score": 248,
       "diagnoseTag": "검토"
     },
     {
       "keyword": "수면에좋은영양제",
-      "pc": 100,
-      "mobile": 1000,
+      "pc": 110,
+      "mobile": 990,
       "total": 1100,
       "compIdx": "높음",
       "score": 220,
@@ -222,56 +222,56 @@
     },
     {
       "keyword": "보습로션",
-      "pc": 180,
+      "pc": 190,
       "mobile": 700,
-      "total": 880,
+      "total": 890,
       "compIdx": "높음",
-      "score": 176,
+      "score": 178,
       "diagnoseTag": "검토"
     },
     {
       "keyword": "건강관리",
       "pc": 240,
-      "mobile": 510,
-      "total": 750,
+      "mobile": 520,
+      "total": 760,
       "compIdx": "높음",
-      "score": 150,
+      "score": 152,
       "diagnoseTag": "검토"
     },
     {
       "keyword": "웰니스코어",
       "pc": 70,
-      "mobile": 290,
-      "total": 360,
+      "mobile": 280,
+      "total": 350,
       "compIdx": "중간",
-      "score": 144,
+      "score": 140,
       "diagnoseTag": "검토"
     },
     {
       "keyword": "수면유도",
-      "pc": 40,
+      "pc": 50,
       "mobile": 300,
-      "total": 340,
+      "total": 350,
       "compIdx": "중간",
-      "score": 136,
+      "score": 140,
       "diagnoseTag": "검토"
     },
     {
       "keyword": "웰니스사료",
-      "pc": 30,
+      "pc": 40,
       "mobile": 280,
-      "total": 310,
+      "total": 320,
       "compIdx": "중간",
-      "score": 124,
+      "score": 128,
       "diagnoseTag": "검토"
     },
     {
       "keyword": "기초스킨케어",
       "pc": 10,
-      "mobile": 300,
-      "total": 310,
+      "mobile": 280,
+      "total": 290,
       "compIdx": "중간",
-      "score": 124,
+      "score": 116,
       "diagnoseTag": "검토"
     },
     {
@@ -284,6 +284,15 @@
       "diagnoseTag": "검토"
     },
     {
+      "keyword": "웰니스여행",
+      "pc": 110,
+      "mobile": 340,
+      "total": 450,
+      "compIdx": "높음",
+      "score": 90,
+      "diagnoseTag": "보류"
+    },
+    {
       "keyword": "셀프케어",
       "pc": 20,
       "mobile": 200,
@@ -293,30 +302,21 @@
       "diagnoseTag": "보류"
     },
     {
-      "keyword": "웰니스여행",
-      "pc": 100,
-      "mobile": 330,
-      "total": 430,
-      "compIdx": "높음",
-      "score": 86,
-      "diagnoseTag": "보류"
-    },
-    {
-      "keyword": "보습토너",
-      "pc": 20,
-      "mobile": 190,
-      "total": 210,
-      "compIdx": "중간",
-      "score": 84,
-      "diagnoseTag": "보류"
-    },
-    {
       "keyword": "피부보습",
       "pc": 70,
       "mobile": 140,
       "total": 210,
       "compIdx": "중간",
       "score": 84,
+      "diagnoseTag": "보류"
+    },
+    {
+      "keyword": "보습토너",
+      "pc": 20,
+      "mobile": 180,
+      "total": 200,
+      "compIdx": "중간",
+      "score": 80,
       "diagnoseTag": "보류"
     },
     {
@@ -339,29 +339,11 @@
     },
     {
       "keyword": "보습밤",
-      "pc": 50,
-      "mobile": 320,
-      "total": 370,
-      "compIdx": "높음",
-      "score": 74,
-      "diagnoseTag": "보류"
-    },
-    {
-      "keyword": "수면음료",
-      "pc": 80,
-      "mobile": 280,
-      "total": 360,
-      "compIdx": "높음",
-      "score": 72,
-      "diagnoseTag": "보류"
-    },
-    {
-      "keyword": "고보습바디크림",
       "pc": 60,
-      "mobile": 300,
-      "total": 360,
+      "mobile": 320,
+      "total": 380,
       "compIdx": "높음",
-      "score": 72,
+      "score": 76,
       "diagnoseTag": "보류"
     },
     {
@@ -380,6 +362,24 @@
       "total": 350,
       "compIdx": "높음",
       "score": 70,
+      "diagnoseTag": "보류"
+    },
+    {
+      "keyword": "고보습바디크림",
+      "pc": 60,
+      "mobile": 290,
+      "total": 350,
+      "compIdx": "높음",
+      "score": 70,
+      "diagnoseTag": "보류"
+    },
+    {
+      "keyword": "수면음료",
+      "pc": 70,
+      "mobile": 270,
+      "total": 340,
+      "compIdx": "높음",
+      "score": 68,
       "diagnoseTag": "보류"
     },
     {
@@ -428,21 +428,12 @@
       "diagnoseTag": "보류"
     },
     {
-      "keyword": "메디컬스킨케어",
-      "pc": 10,
-      "mobile": 100,
-      "total": 110,
-      "compIdx": "중간",
-      "score": 44,
-      "diagnoseTag": "보류"
-    },
-    {
-      "keyword": "수면오일",
+      "keyword": "수면장애에좋은음식",
       "pc": 20,
-      "mobile": 90,
-      "total": 110,
-      "compIdx": "중간",
-      "score": 44,
+      "mobile": 190,
+      "total": 210,
+      "compIdx": "높음",
+      "score": 42,
       "diagnoseTag": "보류"
     },
     {
@@ -455,11 +446,20 @@
       "diagnoseTag": "보류"
     },
     {
-      "keyword": "수면장애에좋은음식",
+      "keyword": "메디컬스킨케어",
       "pc": 10,
-      "mobile": 190,
-      "total": 200,
-      "compIdx": "높음",
+      "mobile": 90,
+      "total": 100,
+      "compIdx": "중간",
+      "score": 40,
+      "diagnoseTag": "보류"
+    },
+    {
+      "keyword": "수면오일",
+      "pc": 20,
+      "mobile": 80,
+      "total": 100,
+      "compIdx": "중간",
       "score": 40,
       "diagnoseTag": "보류"
     },
@@ -474,8 +474,17 @@
     },
     {
       "keyword": "수면질개선",
-      "pc": 30,
+      "pc": 40,
       "mobile": 140,
+      "total": 180,
+      "compIdx": "높음",
+      "score": 36,
+      "diagnoseTag": "보류"
+    },
+    {
+      "keyword": "수면에좋은향",
+      "pc": 20,
+      "mobile": 150,
       "total": 170,
       "compIdx": "높음",
       "score": 34,
@@ -489,33 +498,6 @@
       "compIdx": "중간",
       "score": 32,
       "diagnoseTag": "보류"
-    },
-    {
-      "keyword": "보습스킨",
-      "pc": 10,
-      "mobile": 70,
-      "total": 80,
-      "compIdx": "중간",
-      "score": 32,
-      "diagnoseTag": "보류"
-    },
-    {
-      "keyword": "수면에좋은향",
-      "pc": 10,
-      "mobile": 150,
-      "total": 160,
-      "compIdx": "높음",
-      "score": 32,
-      "diagnoseTag": "보류"
-    },
-    {
-      "keyword": "한국바디케어운동협회",
-      "pc": 10,
-      "mobile": 20,
-      "total": 30,
-      "compIdx": "낮음",
-      "score": 30,
-      "diagnoseTag": "검색량부족"
     },
     {
       "keyword": "보습오일",
@@ -572,11 +554,11 @@
       "diagnoseTag": "보류"
     },
     {
-      "keyword": "스킨케어브랜드",
-      "pc": 60,
-      "mobile": 80,
-      "total": 140,
-      "compIdx": "높음",
+      "keyword": "보습스킨",
+      "pc": 10,
+      "mobile": 60,
+      "total": 70,
+      "compIdx": "중간",
       "score": 28,
       "diagnoseTag": "보류"
     },
@@ -587,6 +569,15 @@
       "total": 140,
       "compIdx": "높음",
       "score": 28,
+      "diagnoseTag": "보류"
+    },
+    {
+      "keyword": "스킨케어브랜드",
+      "pc": 60,
+      "mobile": 70,
+      "total": 130,
+      "compIdx": "높음",
+      "score": 26,
       "diagnoseTag": "보류"
     },
     {
@@ -617,6 +608,15 @@
       "diagnoseTag": "보류"
     },
     {
+      "keyword": "웰니스플레이크",
+      "pc": 10,
+      "mobile": 50,
+      "total": 60,
+      "compIdx": "중간",
+      "score": 24,
+      "diagnoseTag": "보류"
+    },
+    {
       "keyword": "씨가드릴렉스",
       "pc": 10,
       "mobile": 50,
@@ -626,9 +626,18 @@
       "diagnoseTag": "보류"
     },
     {
+      "keyword": "수면건강",
+      "pc": 30,
+      "mobile": 90,
+      "total": 120,
+      "compIdx": "높음",
+      "score": 24,
+      "diagnoseTag": "보류"
+    },
+    {
       "keyword": "남성스킨케어",
-      "pc": 40,
-      "mobile": 70,
+      "pc": 50,
+      "mobile": 60,
       "total": 110,
       "compIdx": "높음",
       "score": 22,
@@ -636,15 +645,6 @@
     },
     {
       "keyword": "수면용품",
-      "pc": 30,
-      "mobile": 80,
-      "total": 110,
-      "compIdx": "높음",
-      "score": 22,
-      "diagnoseTag": "보류"
-    },
-    {
-      "keyword": "수면건강",
       "pc": 30,
       "mobile": 80,
       "total": 110,
@@ -662,16 +662,16 @@
       "diagnoseTag": "보류"
     },
     {
-      "keyword": "웰니스플레이크",
+      "keyword": "한국바디케어운동협회",
       "pc": 10,
-      "mobile": 40,
-      "total": 50,
-      "compIdx": "중간",
+      "mobile": 10,
+      "total": 20,
+      "compIdx": "낮음",
       "score": 20,
-      "diagnoseTag": "보류"
+      "diagnoseTag": "검색량부족"
     },
     {
-      "keyword": "웰니스고양이사료",
+      "keyword": "웰니스코어사료",
       "pc": 5,
       "mobile": 40,
       "total": 45,
@@ -680,7 +680,7 @@
       "diagnoseTag": "검색량부족"
     },
     {
-      "keyword": "웰니스캣코어",
+      "keyword": "웰니스고양이사료",
       "pc": 5,
       "mobile": 40,
       "total": 45,
@@ -725,6 +725,15 @@
       "diagnoseTag": "보류"
     },
     {
+      "keyword": "바디케어협회",
+      "pc": 10,
+      "mobile": 5,
+      "total": 15,
+      "compIdx": "낮음",
+      "score": 15,
+      "diagnoseTag": "검색량부족"
+    },
+    {
       "keyword": "미백보습크림",
       "pc": 5,
       "mobile": 10,
@@ -761,7 +770,7 @@
       "diagnoseTag": "보류"
     },
     {
-      "keyword": "웰니스코어사료",
+      "keyword": "힐링마을",
       "pc": 5,
       "mobile": 30,
       "total": 35,
@@ -770,7 +779,16 @@
       "diagnoseTag": "검색량부족"
     },
     {
-      "keyword": "힐링마을",
+      "keyword": "웰니스캣",
+      "pc": 5,
+      "mobile": 30,
+      "total": 35,
+      "compIdx": "중간",
+      "score": 14,
+      "diagnoseTag": "검색량부족"
+    },
+    {
+      "keyword": "웰니스캣코어",
       "pc": 5,
       "mobile": 30,
       "total": 35,
@@ -785,6 +803,15 @@
       "total": 70,
       "compIdx": "높음",
       "score": 14,
+      "diagnoseTag": "보류"
+    },
+    {
+      "keyword": "웰니스파우치",
+      "pc": 5,
+      "mobile": 60,
+      "total": 65,
+      "compIdx": "높음",
+      "score": 13,
       "diagnoseTag": "보류"
     },
     {
@@ -806,40 +833,13 @@
       "diagnoseTag": "보류"
     },
     {
-      "keyword": "웰니스파우치",
-      "pc": 5,
-      "mobile": 50,
-      "total": 55,
-      "compIdx": "높음",
-      "score": 11,
-      "diagnoseTag": "보류"
-    },
-    {
-      "keyword": "웰니스시그니처",
-      "pc": 5,
-      "mobile": 50,
-      "total": 55,
-      "compIdx": "높음",
-      "score": 11,
-      "diagnoseTag": "보류"
-    },
-    {
       "keyword": "수면에좋은",
-      "pc": 5,
+      "pc": 10,
       "mobile": 50,
-      "total": 55,
+      "total": 60,
       "compIdx": "높음",
-      "score": 11,
+      "score": 12,
       "diagnoseTag": "보류"
-    },
-    {
-      "keyword": "바디케어협회",
-      "pc": 5,
-      "mobile": 5,
-      "total": 10,
-      "compIdx": "낮음",
-      "score": 10,
-      "diagnoseTag": "검색량부족"
     },
     {
       "keyword": "웰니스인도어",
@@ -847,15 +847,6 @@
       "mobile": 5,
       "total": 10,
       "compIdx": "낮음",
-      "score": 10,
-      "diagnoseTag": "검색량부족"
-    },
-    {
-      "keyword": "웰니스캣",
-      "pc": 5,
-      "mobile": 20,
-      "total": 25,
-      "compIdx": "중간",
       "score": 10,
       "diagnoseTag": "검색량부족"
     },
@@ -896,6 +887,15 @@
       "diagnoseTag": "검색량부족"
     },
     {
+      "keyword": "50대스킨케어",
+      "pc": 10,
+      "mobile": 40,
+      "total": 50,
+      "compIdx": "높음",
+      "score": 10,
+      "diagnoseTag": "보류"
+    },
+    {
       "keyword": "화장품스킨케어",
       "pc": 5,
       "mobile": 5,
@@ -905,7 +905,7 @@
       "diagnoseTag": "검색량부족"
     },
     {
-      "keyword": "50대스킨케어",
+      "keyword": "웰니스시그니처",
       "pc": 5,
       "mobile": 40,
       "total": 45,
@@ -935,6 +935,15 @@
       "keyword": "수면건강기능식품",
       "pc": 20,
       "mobile": 20,
+      "total": 40,
+      "compIdx": "높음",
+      "score": 8,
+      "diagnoseTag": "검색량부족"
+    },
+    {
+      "keyword": "수면건강식품",
+      "pc": 10,
+      "mobile": 30,
       "total": 40,
       "compIdx": "높음",
       "score": 8,
@@ -1050,15 +1059,6 @@
     },
     {
       "keyword": "수면유도식품",
-      "pc": 5,
-      "mobile": 20,
-      "total": 25,
-      "compIdx": "높음",
-      "score": 5,
-      "diagnoseTag": "검색량부족"
-    },
-    {
-      "keyword": "수면건강식품",
       "pc": 5,
       "mobile": 20,
       "total": 25,
